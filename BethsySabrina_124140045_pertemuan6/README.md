@@ -1,9 +1,9 @@
 # Pemrograman Web - Pertemuan 6: RESTful API Mahasiswa & Matakuliah (Pyramid)
 
 ## Identitas
-- Nama Lengkap : [ISI NAMA]
-- NIM          : [ISI NIM]
-- Kelas        : [RA / RB]
+- Nama Lengkap : Bethsy Sabrina
+- NIM          : 124140045
+- Kelas        : RA
 
 ## Deskripsi
 Aplikasi RESTful API berbasis Pyramid + SQLAlchemy + PostgreSQL untuk
